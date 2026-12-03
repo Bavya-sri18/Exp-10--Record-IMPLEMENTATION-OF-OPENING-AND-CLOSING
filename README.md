@@ -71,7 +71,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 image = np.zeros((500, 500, 3), dtype=np.uint8)
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'Open and Close', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+cv2.putText(image, 'BAVYA SRI B', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 kernel = np.ones((3, 3), np.uint8)
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  
 plt.title("Input Image with Text")
@@ -91,18 +91,15 @@ plt.axis('off')
 
 ### Original Image
 
-<img width="667" height="535" alt="image" src="https://github.com/user-attachments/assets/b03e6e37-b284-4305-ab09-e9340fca3e7f" />
-
+<img width="672" height="550" alt="image" src="https://github.com/user-attachments/assets/3fdee188-2d51-4748-be69-b3bc14dc660e" />
 
 ### Opening Operation
 
-<img width="682" height="532" alt="image" src="https://github.com/user-attachments/assets/3cd630e0-9c26-47ee-bc28-e67908d6e984" />
-
+<img width="692" height="542" alt="image" src="https://github.com/user-attachments/assets/edaa0c88-432f-4074-920b-0905df35caad" />
 
 ### Closing Operation
 
-<img width="671" height="541" alt="image" src="https://github.com/user-attachments/assets/d5127d5e-7a20-49d5-966e-85f959147cda" />
-
+<img width="677" height="550" alt="image" src="https://github.com/user-attachments/assets/94f3148a-6717-4d36-a3d1-8b53c80f3f4a" />
 
 ## Result
 
